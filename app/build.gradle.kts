@@ -57,5 +57,9 @@ dependencies {
     androidTestImplementation(libs.androidx.ui.test.junit4)
     debugImplementation(libs.androidx.ui.tooling)
     debugImplementation(libs.androidx.ui.test.manifest)
-
+    implementation("androidx.datastore:datastore-preferences:1.1.1")
+    // Integración de ViewModel moderno con Jetpack Compose
+    implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.7.0")
+    // Soporte para observar variables LiveData desde Compose
+    implementation("androidx.compose.runtime:runtime-livedata")
 }
