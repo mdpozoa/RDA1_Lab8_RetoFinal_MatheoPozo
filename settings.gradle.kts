@@ -19,6 +19,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "LifecycleMaster"
+rootProject.name = "Review Resilience"
 include(":app")
  
